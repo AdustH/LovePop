@@ -27,6 +27,10 @@
 ## 🧁 效果预览
 
 > 考虑到电脑性能影响设置了弹窗窗口上限为300
+>
+
+https://github.com/user-attachments/assets/fc0d79a3-fa73-44ce-bcf6-be988080acbd
+
 
 > 每个弹窗都拥有不同的颜色和甜蜜信息 💌  
 
@@ -35,10 +39,6 @@
 ## 🛠️ 使用方法
 
 ### 1️⃣ 克隆仓库
-```bash
-git clone https://github.com/YourUsername/LovePop.git
-cd LovePop
-```
 ### 2️⃣ 运行程序
 ```bash
 python love.py
