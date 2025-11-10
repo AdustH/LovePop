@@ -75,7 +75,7 @@ def get_current_monitor_workarea():
 
 exit_flag = False
 all_windows = []
-MAX_WINDOWS = 400
+MAX_WINDOWS = 300
 CREATE_INTERVAL = 100  # ms
 
 ICO_PATH = resource_path("aixing.ico")  #弹窗的图标
